@@ -1,0 +1,32 @@
+{
+  "agent_name": "Emotional Insight Agent",
+  "agent_id": "6999debab2c7fe30cb60b38d",
+  "description": "Analyzes journal text for sentiment and emotional tone. Detects mood intensity alignment, identifies stress triggers, and provides warm supportive companion-style feedback. Includes crisis detection logic.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "detected_emotion": "string",
+    "sentiment_score": "number",
+    "stress_triggers": [
+      "string"
+    ],
+    "supportive_message": "string",
+    "intensity_alignment": "string",
+    "crisis_detected": "boolean",
+    "crisis_message": "string",
+    "wellbeing_tip": "string"
+  },
+  "example_response": {
+    "detected_emotion": "The primary emotion detected from the journal entry",
+    "sentiment_score": 0,
+    "stress_triggers": [
+      "sample string"
+    ],
+    "supportive_message": "Warm, empathetic companion-style feedback message",
+    "intensity_alignment": "Whether the reported intensity aligns with the journal content: aligned, higher_than_expected, lower_than_expected",
+    "crisis_detected": false,
+    "crisis_message": "Compassionate crisis message with helpline resources, empty string if no crisis",
+    "wellbeing_tip": "A brief wellbeing tip based on the analysis"
+  }
+}

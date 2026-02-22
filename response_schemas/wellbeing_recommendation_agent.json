@@ -1,0 +1,51 @@
+{
+  "agent_id": "6999deba1868c611d869807e",
+  "agent_name": "Wellbeing Recommendation Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "breathing_exercise": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "steps": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "description": "Personalized breathing exercise with step-by-step instructions"
+    },
+    "mindfulness_tip": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "content": { "type": "string" }
+      },
+      "description": "Short mindfulness tip relevant to the mood"
+    },
+    "affirmation": {
+      "type": "string",
+      "description": "Personalized motivational affirmation"
+    },
+    "music_suggestion": {
+      "type": "object",
+      "properties": {
+        "genre": { "type": "string" },
+        "artist": { "type": "string" },
+        "song": { "type": "string" },
+        "reason": { "type": "string" }
+      },
+      "description": "Mood-appropriate music suggestion"
+    },
+    "activity_suggestion": {
+      "type": "string",
+      "description": "Optional activity or habit adjustment suggestion"
+    },
+    "overall_message": {
+      "type": "string",
+      "description": "A warm overall supportive message tying all recommendations together"
+    }
+  }
+}

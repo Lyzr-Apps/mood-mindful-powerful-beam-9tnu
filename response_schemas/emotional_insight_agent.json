@@ -1,0 +1,42 @@
+{
+  "agent_id": "6999debab2c7fe30cb60b38d",
+  "agent_name": "Emotional Insight Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "detected_emotion": {
+      "type": "string",
+      "description": "The primary emotion detected from the journal entry"
+    },
+    "sentiment_score": {
+      "type": "number",
+      "description": "Sentiment score from -1 (very negative) to 1 (very positive)"
+    },
+    "stress_triggers": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "List of stress triggers identified in the journal"
+    },
+    "supportive_message": {
+      "type": "string",
+      "description": "Warm, empathetic companion-style feedback message"
+    },
+    "intensity_alignment": {
+      "type": "string",
+      "description": "Whether the reported intensity aligns with the journal content: aligned, higher_than_expected, lower_than_expected"
+    },
+    "crisis_detected": {
+      "type": "boolean",
+      "description": "Whether crisis signals were detected"
+    },
+    "crisis_message": {
+      "type": "string",
+      "description": "Compassionate crisis message with helpline resources, empty string if no crisis"
+    },
+    "wellbeing_tip": {
+      "type": "string",
+      "description": "A brief wellbeing tip based on the analysis"
+    }
+  }
+}

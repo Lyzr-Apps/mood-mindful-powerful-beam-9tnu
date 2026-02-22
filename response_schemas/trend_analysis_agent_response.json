@@ -1,0 +1,72 @@
+{
+  "agent_name": "Trend Analysis Agent",
+  "agent_id": "6999debab2c7fe30cb60b390",
+  "description": "Reviews mood history to generate trend summaries, identify common emotions, detect repeated stress triggers, predict mood trends, and correlate mood with habit tags. Structures data for PDF export.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "trend_summary": "string",
+    "most_common_emotions": [
+      {
+        "emotion": "string",
+        "count": "number",
+        "avg_intensity": "number"
+      }
+    ],
+    "stress_triggers": [
+      "string"
+    ],
+    "emotional_patterns": [
+      "string"
+    ],
+    "mood_predictions": "string",
+    "habit_correlations": [
+      {
+        "habit": "string",
+        "correlation": "string"
+      }
+    ],
+    "actionable_insights": [
+      "string"
+    ],
+    "report_title": "string",
+    "report_period": "string"
+  },
+  "example_response": {
+    "trend_summary": "Overall trend summary of mood patterns",
+    "most_common_emotions": [
+      {
+        "emotion": "sample string",
+        "count": 0,
+        "avg_intensity": 0
+      }
+    ],
+    "stress_triggers": [
+      "sample string"
+    ],
+    "emotional_patterns": [
+      "sample string"
+    ],
+    "mood_predictions": "Predicted upcoming mood trends based on historical data",
+    "habit_correlations": [
+      {
+        "habit": "sample string",
+        "correlation": "sample string"
+      }
+    ],
+    "actionable_insights": [
+      "sample string"
+    ],
+    "report_title": "Title for the mood report",
+    "report_period": "Time period covered by this analysis"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

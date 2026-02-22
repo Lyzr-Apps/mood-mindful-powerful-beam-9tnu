@@ -1,0 +1,51 @@
+{
+  "workflow": {
+    "nodes": [
+      { "id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input" },
+      { "id": "emotional_insight_agent", "type": "Agent", "label": "Emotional Insight Agent", "nodeCategory": "agent", "agent_id": "6999debab2c7fe30cb60b38d" },
+      { "id": "trend_analysis_agent", "type": "Agent", "label": "Trend Analysis Agent", "nodeCategory": "agent", "agent_id": "6999debab2c7fe30cb60b390" },
+      { "id": "wellbeing_recommendation_agent", "type": "Agent", "label": "Wellbeing Recommendation Agent", "nodeCategory": "agent", "agent_id": "6999deba1868c611d869807e" },
+      { "id": "output_node", "type": "Output", "label": "Output", "nodeCategory": "end" }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "emotional_insight_agent" },
+      { "source": "input_node", "target": "trend_analysis_agent" },
+      { "source": "input_node", "target": "wellbeing_recommendation_agent" },
+      { "source": "emotional_insight_agent", "target": "output_node" },
+      { "source": "trend_analysis_agent", "target": "output_node" },
+      { "source": "wellbeing_recommendation_agent", "target": "output_node" }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "6999debab2c7fe30cb60b38d",
+      "name": "Emotional Insight Agent",
+      "node_id": "emotional_insight_agent",
+      "provider_id": "openai",
+      "model": "gpt-4o",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "file_output": false
+    },
+    {
+      "agent_id": "6999debab2c7fe30cb60b390",
+      "name": "Trend Analysis Agent",
+      "node_id": "trend_analysis_agent",
+      "provider_id": "openai",
+      "model": "gpt-4o",
+      "temperature": 0.4,
+      "top_p": 1,
+      "file_output": true
+    },
+    {
+      "agent_id": "6999deba1868c611d869807e",
+      "name": "Wellbeing Recommendation Agent",
+      "node_id": "wellbeing_recommendation_agent",
+      "provider_id": "openai",
+      "model": "gpt-4o",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "file_output": false
+    }
+  ]
+}

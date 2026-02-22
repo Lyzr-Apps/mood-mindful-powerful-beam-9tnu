@@ -1,0 +1,63 @@
+{
+  "agent_id": "6999debab2c7fe30cb60b390",
+  "agent_name": "Trend Analysis Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "schema": {
+    "trend_summary": {
+      "type": "string",
+      "description": "Overall trend summary of mood patterns"
+    },
+    "most_common_emotions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "emotion": { "type": "string" },
+          "count": { "type": "number" },
+          "avg_intensity": { "type": "number" }
+        }
+      },
+      "description": "Most frequently occurring emotions with counts and average intensity"
+    },
+    "stress_triggers": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Recurring stress triggers detected across entries"
+    },
+    "emotional_patterns": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Detected emotional patterns and correlations"
+    },
+    "mood_predictions": {
+      "type": "string",
+      "description": "Predicted upcoming mood trends based on historical data"
+    },
+    "habit_correlations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "habit": { "type": "string" },
+          "correlation": { "type": "string" }
+        }
+      },
+      "description": "Correlations between habits and mood"
+    },
+    "actionable_insights": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Specific actionable suggestions based on the analysis"
+    },
+    "report_title": {
+      "type": "string",
+      "description": "Title for the mood report"
+    },
+    "report_period": {
+      "type": "string",
+      "description": "Time period covered by this analysis"
+    }
+  }
+}

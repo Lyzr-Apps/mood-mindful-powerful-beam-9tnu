@@ -1,0 +1,17 @@
+{
+  "agents": {
+    "emotional_insight_agent": {
+      "agent_id": "6999debab2c7fe30cb60b38d",
+      "name": "Emotional Insight Agent"
+    },
+    "trend_analysis_agent": {
+      "agent_id": "6999debab2c7fe30cb60b390",
+      "name": "Trend Analysis Agent",
+      "file_output": true
+    },
+    "wellbeing_recommendation_agent": {
+      "agent_id": "6999deba1868c611d869807e",
+      "name": "Wellbeing Recommendation Agent"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "agent_name": "Wellbeing Recommendation Agent",
+  "agent_id": "6999deba1868c611d869807e",
+  "description": "Generates personalized wellbeing recommendations including breathing exercises, mindfulness tips, motivational affirmations, and mood-appropriate music suggestions based on current and recent mood data.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "breathing_exercise": {
+      "name": "string",
+      "description": "string",
+      "steps": [
+        "string"
+      ]
+    },
+    "mindfulness_tip": {
+      "title": "string",
+      "content": "string"
+    },
+    "affirmation": "string",
+    "music_suggestion": {
+      "genre": "string",
+      "artist": "string",
+      "song": "string",
+      "reason": "string"
+    },
+    "activity_suggestion": "string",
+    "overall_message": "string"
+  },
+  "example_response": {
+    "breathing_exercise": {
+      "name": "sample string",
+      "description": "sample string",
+      "steps": [
+        "sample string"
+      ]
+    },
+    "mindfulness_tip": {
+      "title": "sample string",
+      "content": "sample string"
+    },
+    "affirmation": "Personalized motivational affirmation",
+    "music_suggestion": {
+      "genre": "sample string",
+      "artist": "sample string",
+      "song": "sample string",
+      "reason": "sample string"
+    },
+    "activity_suggestion": "Optional activity or habit adjustment suggestion",
+    "overall_message": "A warm overall supportive message tying all recommendations together"
+  }
+}
